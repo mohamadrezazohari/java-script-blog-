@@ -1,0 +1,39 @@
+@font-face {
+  font-family: sans-vazir;
+  src: url(./assets/fonts/IRANSansX-Black.woff) format(Truetype);
+}
+
+@font-face {
+  font-family: sans-vazirx;
+  src: url(./assets/fonts/IRANSansX-Light.woff) format(Truetype);
+}
+
+h4 {
+  font-family: sans-vazir;
+  margin: 20px;
+}
+
+p {
+  font-family: sans-vazirx;
+}
+
+img {
+  border-radius: 15px;
+  width: 400px;
+  height: 300px;
+}
+
+.content {
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  background-image: linear-gradient(to right, yellow, rgb(248, 248, 247));
+  font-family: sans-vazirx;
+}
+
+.description {
+  border-radius: 10px 25px;
+  margin: 20px;
+  padding: 20px;
+  background-color: #f2f7fe;
+}
